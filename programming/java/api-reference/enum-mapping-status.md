@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: MappingStatus - Dynamsoft Code Parser Java Enumerations
-description: The enumeration MappingStatus of Dynamsoft Code Parser represents the outcome of a mapping operation on a field.
+description: The enumeration MappingStatus of Dynamsoft Code Parser represents the outcome of a mapping operation on a field for Java Edition.
 keywords: Mapping status
 ---
 

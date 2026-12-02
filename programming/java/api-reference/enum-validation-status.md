@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: ValidationStatus - Dynamsoft Code Parser Java Enumerations
-description: The enumeration ValidationStatus of Dynamsoft Code Parser describes the outcome of a validation process on a field.
+description: The enumeration ValidationStatus of Dynamsoft Code Parser describes the outcome of a validation process on a field for Java Edition.
 keywords: Validation status
 ---
 
