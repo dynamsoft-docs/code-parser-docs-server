@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: CodeType - Dynamsoft Code Parser Java Enumerations
-description: The enumeration CodeType of Dynamsoft Code Parser represents all supported code type strings.
+description: The enumeration CodeType of Dynamsoft Code Parser represents all supported code type strings in Java Edition.
 keywords: code type, java
 ---
 
